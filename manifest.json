@@ -1,6 +1,6 @@
 {
   "version": "2026.11.25",
-  "total_size": 255391,
+  "total_size": 256001,
   "file_count": 33,
   "base_url": "https://raw.githubusercontent.com/POC-INDONESIA/fota/main/",
   "files": [
@@ -13,9 +13,9 @@
     },
     {
       "path": "/usr/pocind/api.mpy",
-      "size": 9235,
-      "sha256": "28cce2da45446c5abd1f130aa1a11276ee3011a32f6195e751e2a6136e4eae46",
-      "integrity": "sha256-KMzi2kVEbFq9HxMKoaESdu4wEaMvYZXnUeKmE25OrkY=",
+      "size": 9776,
+      "sha256": "5b2097091d61e395d294ef2e937e165f482d8ba8659248bd67813cf98abc898a",
+      "integrity": "sha256-WyCXCR1h45XSlO8uk34WX0gti6hlkki9Z4E8+Yq8iYo=",
       "url": "latest/pocind/api.mpy"
     },
     {
@@ -48,16 +48,16 @@
     },
     {
       "path": "/usr/pocind/channel_screen.mpy",
-      "size": 9789,
-      "sha256": "118192af260e453fb7a0bafb6d0debccc55f31995d55f3f7acbf99c9108517e4",
-      "integrity": "sha256-EYGSryYORT+3oLr7bQ3rzMVfMZldVfP3rL+ZyRCFF+Q=",
+      "size": 9797,
+      "sha256": "9c7a3893bada358ab201844f1351f255ab846fe6b775cfb8f2eddac148405d48",
+      "integrity": "sha256-nHo4k7raNYqyAYRPE1HyVauEb+a3dc+48u3awUhAXUg=",
       "url": "latest/pocind/channel_screen.mpy"
     },
     {
       "path": "/usr/pocind/config.mpy",
-      "size": 9761,
-      "sha256": "eb8fc8a68d1d99b9d06d6f1dfa23b7fb88c38bfe6e509f8c5b8f04443f9c7f2d",
-      "integrity": "sha256-64/Ipo0dmbnQbW8d+iO3+4jDi/5uUJ+MW48ERD+cfy0=",
+      "size": 9822,
+      "sha256": "decad90827ef704f5ac8096d0dc07445e6ebbc4ba7fd254edf856201cf95bcb3",
+      "integrity": "sha256-3srZCCfvcE9ayAltDcB0RebrvEun/SVO34ViAc+VvLM=",
       "url": "latest/pocind/config.mpy"
     },
     {
