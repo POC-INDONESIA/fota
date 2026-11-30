@@ -1,7 +1,7 @@
 {
   "version": "2026.11.25",
-  "total_size": 222249,
-  "file_count": 30,
+  "total_size": 253748,
+  "file_count": 33,
   "base_url": "https://raw.githubusercontent.com/POC-INDONESIA/fota/main/",
   "files": [
     {
@@ -13,9 +13,9 @@
     },
     {
       "path": "/usr/pocind/api.mpy",
-      "size": 2947,
-      "sha256": "fe0eba3ef8eb093a641e96e8165c55ee0b35b2509f1bf4b6f9a61b4f87a72f92",
-      "integrity": "sha256-/g66PvjrCTpkHpboFlxV7gs1slCfG/S2+aYbT4enL5I=",
+      "size": 8324,
+      "sha256": "5ee3dc638b8f850f1477e56fab1db5cc84d790bf92c1f127f60fad74e7a9fb67",
+      "integrity": "sha256-XuPcY4uPhQ8Ud+Vvqx21zITXkL+SwfEn9g+tdOep+2c=",
       "url": "latest/pocind/api.mpy"
     },
     {
@@ -34,9 +34,9 @@
     },
     {
       "path": "/usr/pocind/audio_link.mpy",
-      "size": 4844,
-      "sha256": "df412cad1c470b2f187e4f37f2d3c305aec1a10eebc522a348ad180d5918c7a6",
-      "integrity": "sha256-30EsrRxHCy8Yfk838tPDBa7BoQ7rxSKjSK0YDVkYx6Y=",
+      "size": 7490,
+      "sha256": "3842fa31fedb252f8b426fb234408250416c1f9cd9ff35559de8fbc30e2e8149",
+      "integrity": "sha256-OEL6Mf7bJS+LQm+yNECCUEFsH5zZ/zVVnej7ww4ugUk=",
       "url": "latest/pocind/audio_link.mpy"
     },
     {
@@ -48,23 +48,44 @@
     },
     {
       "path": "/usr/pocind/channel_screen.mpy",
-      "size": 7122,
-      "sha256": "5a14948dd98051b8dfd8c463c9630cb4886c2af2e138b750d51e3733d1f65cd5",
-      "integrity": "sha256-WhSUjdmAUbjf2MRjyWMMtIhsKvLhOLdQ1R43M9H2XNU=",
+      "size": 9240,
+      "sha256": "20ccc1d112776e6da80ae35e95563335be3958fd87711f5e173de7419a8db845",
+      "integrity": "sha256-IMzB0RJ3bm2oCuNelVYzNb45WP2HcR9eFz3nQZqNuEU=",
       "url": "latest/pocind/channel_screen.mpy"
     },
     {
       "path": "/usr/pocind/config.mpy",
-      "size": 8487,
-      "sha256": "93b7315f7744d71e7ebf1bc057a5137102a984bbae3b43c99299bee6e3cd1ff9",
-      "integrity": "sha256-k7cxX3dE1x5+vxvAV6UTcQKphLuuO0PJkpm+5uPNH/k=",
+      "size": 9656,
+      "sha256": "764c3805f3afcf847a2628f2aefc406ca52c6d1cea2a6ab89064749a9e142ddb",
+      "integrity": "sha256-dkw4BfOvz4R6JijyrvxAbKUsbRzqKmq4kGR0mp4ULds=",
       "url": "latest/pocind/config.mpy"
     },
     {
+      "path": "/usr/pocind/dev.mpy",
+      "size": 236,
+      "sha256": "b263a305e85e8d2b6c198660aecf7c8c15809b61a3baec4d9990b7f084be92d7",
+      "integrity": "sha256-smOjBehejStsGYZgrs98jBWAm2GjuuxNmZC38IS+ktc=",
+      "url": "latest/pocind/dev.mpy"
+    },
+    {
+      "path": "/usr/pocind/devcfg.mpy",
+      "size": 2732,
+      "sha256": "0bfb8e2d16df74750c64532875cd5d8a71f935d0b0c4f696b53c0a96dd7c67b0",
+      "integrity": "sha256-C/uOLRbfdHUMZFModc1dinH5NdCwxPaWtTwKlt18Z7A=",
+      "url": "latest/pocind/devcfg.mpy"
+    },
+    {
+      "path": "/usr/pocind/devprobe.mpy",
+      "size": 5090,
+      "sha256": "9e20bc8c502e8bfd2af12d62554bae7a60af7eb62bf87feb3d9d5776af0f4506",
+      "integrity": "sha256-niC8jFAui/0q8S1iVUuuemCvfrYr+H/rPZ1Xdq8PRQY=",
+      "url": "latest/pocind/devprobe.mpy"
+    },
+    {
       "path": "/usr/pocind/display.mpy",
-      "size": 5443,
-      "sha256": "e8ea24de3c44d097604cc79edef7f0b40fc02e8951c65ce6194aedff663fa9b2",
-      "integrity": "sha256-6Ook3jxE0JdgTMee3vfwtA/ALolRxlzmGUrt/2Y/qbI=",
+      "size": 6745,
+      "sha256": "5b9033212b6ee39d0a58adb1b980070013e52249df5358044dd16b88fcc25979",
+      "integrity": "sha256-W5AzIStu450KWK2xuYAHABPlIknfU1gETdFriPzCWXk=",
       "url": "latest/pocind/display.mpy"
     },
     {
@@ -76,16 +97,16 @@
     },
     {
       "path": "/usr/pocind/keys.mpy",
-      "size": 3074,
-      "sha256": "31619163acf01d4a1ecc1cd0ce91960bf71bd7e7590a284fd854d5a3a731a315",
-      "integrity": "sha256-MWGRY6zwHUoezBzQzpGWC/cb1+dZCihP2FTVo6cxoxU=",
+      "size": 3646,
+      "sha256": "e4045f5c76babaf24e62a1dfbeb2a332dfc52f2cadcd68060d35a9d6a4785d2b",
+      "integrity": "sha256-5ARfXHa6uvJOYqHfvrKjMt/FLyytzWgGDTWp1qR4XSs=",
       "url": "latest/pocind/keys.mpy"
     },
     {
       "path": "/usr/pocind/login.mpy",
-      "size": 9679,
-      "sha256": "0504c96e21da17702624df7cd0e1e772baec240c00387e15bc70b8f167cc07c4",
-      "integrity": "sha256-BQTJbiHaF3AmJN980OHncrrsJAwAOH4VvHC48WfMB8Q=",
+      "size": 10573,
+      "sha256": "867d53066a6e73f16b29118e569fabb3969d423fb08b8e7001bf7dff3edfc048",
+      "integrity": "sha256-hn1TBmpuc/FrKRGOVp+rs5adQj+wi45wAb99/z7fwEg=",
       "url": "latest/pocind/login.mpy"
     },
     {
@@ -104,16 +125,16 @@
     },
     {
       "path": "/usr/pocind/main.mpy",
-      "size": 11916,
-      "sha256": "5464eda143d3198dbe3981ec934bb04b90945cf2a4fba8ae2737d3a39bf10dea",
-      "integrity": "sha256-VGTtoUPTGY2+OYHsk0uwS5CUXPKk+6iuJzfTo5vxDeo=",
+      "size": 15299,
+      "sha256": "2d87ddc185d54f6e79af0462a091c51209e0e1426a87c2354a86fcd1ffcd5084",
+      "integrity": "sha256-LYfdwYXVT255rwRioJHFEgng4UJqh8I1Sob80f/NUIQ=",
       "url": "latest/pocind/main.mpy"
     },
     {
       "path": "/usr/pocind/mic_link.mpy",
-      "size": 4415,
-      "sha256": "7f3caa6074b0d65d9d0094e069c290ab52d67bc7356750018a4899acd81b7cb8",
-      "integrity": "sha256-fzyqYHSw1l2dAJTgacKQq1LWe8c1Z1ABikiZrNgbfLg=",
+      "size": 4897,
+      "sha256": "85e63acb83f79da0de3606dc5f55d299676f5baf200aa66a5b5929335c4622bf",
+      "integrity": "sha256-heY6y4P3naDeNgbcX1XSmWdvW68gCqZqW1kpM1xGIr8=",
       "url": "latest/pocind/mic_link.mpy"
     },
     {
@@ -132,23 +153,23 @@
     },
     {
       "path": "/usr/pocind/powerkey.mpy",
-      "size": 4573,
-      "sha256": "da90001bfcf6cf64fd10001fbb57df672486351c641a66df382e9feab623f59e",
-      "integrity": "sha256-2pAAG/z2z2T9EAAfu1ffZySGNRxkGmbfOC6f6rYj9Z4=",
+      "size": 4919,
+      "sha256": "fece5f5508b548ed6421f96906da4db46174c6a267a8934a932170e81326f8b1",
+      "integrity": "sha256-/s5fVQi1SO1kIflpBtpNtGF0xqJnqJNKkyFw6BMm+LE=",
       "url": "latest/pocind/powerkey.mpy"
     },
     {
       "path": "/usr/pocind/ptt_link.mpy",
-      "size": 46225,
-      "sha256": "406a6902133fd8b653990004d05fe755b98b574018977c93859365313b8f3906",
-      "integrity": "sha256-QGppAhM/2LZTmQAE0F/nVbmLV0AYl3yThZNlMTuPOQY=",
+      "size": 49893,
+      "sha256": "c35eb77124662b7486e5375d577141035a3b40de90c13727c2c4b8f6846e0d54",
+      "integrity": "sha256-w163cSRmK3SG5TddV3FBA1o7QN6QwTcnwsS49oRuDVQ=",
       "url": "latest/pocind/ptt_link.mpy"
     },
     {
       "path": "/usr/pocind/settings.mpy",
-      "size": 5802,
-      "sha256": "fbbef3b481d50f2a4d413cda4cb11248a12accc63bd1ed5b6a8efc8dd2d5a2da",
-      "integrity": "sha256-+77ztIHVDypNQTzaTLESSKEqzMY70e1bao78jdLVoto=",
+      "size": 6095,
+      "sha256": "1f32ebb7c5b7c543b9bb7403d610854205331818c03238734ebecb49e67fd6b7",
+      "integrity": "sha256-HzLrt8W3xUO5u3QD1hCFQgUzGBjAMjhzTr7LSeZ/1rc=",
       "url": "latest/pocind/settings.mpy"
     },
     {
@@ -160,9 +181,9 @@
     },
     {
       "path": "/usr/pocind/splash.mpy",
-      "size": 488,
-      "sha256": "5e88b3472532c4045f0f32d211ea9bd9d9d77976bdd2db977b9eed9873a29772",
-      "integrity": "sha256-XoizRyUyxARfDzLSEeqb2dnXeXa90tuXe57tmHOil3I=",
+      "size": 539,
+      "sha256": "dd59177a455224a69ac819bb7a0d4ca2b1795aa44312967c3e686e0a474020b4",
+      "integrity": "sha256-3VkXekVSJKaayBm7eg1MorF5WqRDEpZ8PmhuCkdAILQ=",
       "url": "latest/pocind/splash.mpy"
     },
     {
@@ -188,30 +209,30 @@
     },
     {
       "path": "/usr/pocind/ui.mpy",
-      "size": 10019,
-      "sha256": "48e1242db8903afddee3a40845cbdf829233c53daa8f6cea831127f79c4798e0",
-      "integrity": "sha256-SOEkLbiQOv3e46QIRcvfgpIzxT2qj2zqgxEn95xHmOA=",
+      "size": 10237,
+      "sha256": "f9b6a6af75846cbd9b42e981b9d2e1ef5386af4309d12879eae6a01ab6dea4ae",
+      "integrity": "sha256-+bamr3WEbL2bQumBudLh71OGr0MJ0Sh56uagGrbepK4=",
       "url": "latest/pocind/ui.mpy"
     },
     {
       "path": "/usr/pocind/updater.mpy",
-      "size": 12396,
-      "sha256": "9e15cc738de01ba79c3bce724f1d2eca9d30b8de23ec3653c3b03d789a42d5e0",
-      "integrity": "sha256-nhXMc43gG6ecO85yTx0uyp0wuN4j7DZTw7A9eJpC1eA=",
+      "size": 12451,
+      "sha256": "e4b67dd3f734d5801aa82076da0d3b5f45c1ce488b66c4ccaea8356698d88ebb",
+      "integrity": "sha256-5LZ90/c01YAaqCB22g07X0XBzkiLZsTMrqg1ZpjYjrs=",
       "url": "latest/pocind/updater.mpy"
     },
     {
       "path": "/usr/pocind/user_screen.mpy",
-      "size": 1777,
-      "sha256": "85cec55d99e7ddb666cf1f7b8c38c6e0b1cec8e2b2a79a70d67c09e00471e95f",
-      "integrity": "sha256-hc7FXZnn3bZmzx97jDjG4LHOyOKyp5pw1nwJ4ARx6V8=",
+      "size": 1922,
+      "sha256": "3007c3a3f3aa5c3b946c58487062791f4fc67ef170e701b2e35e1ed307530523",
+      "integrity": "sha256-MAfDo/OqXDuUbFhIcGJ5H0/GfvFw5wGy414e0wdTBSM=",
       "url": "latest/pocind/user_screen.mpy"
     },
     {
       "path": "/usr/pocind/ws_client.mpy",
-      "size": 4132,
-      "sha256": "a15edc6c2402df5ad1f1f40737779dd3d368e6ed2a3d2a04436bdf5364e74ae8",
-      "integrity": "sha256-oV7cbCQC31rR8fQHN3ed09No5u0qPSoEQ2vfU2TnSug=",
+      "size": 4854,
+      "sha256": "4bb269118c353d91632dc5e6f1bc0902efe76cd0a05020ef06f2ff2996f7906a",
+      "integrity": "sha256-S7JpEYw1PZFjLcXm8bwJAu/nbNCgUCDvBvL/KZb3kGo=",
       "url": "latest/pocind/ws_client.mpy"
     }
   ]
