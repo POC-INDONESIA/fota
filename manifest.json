@@ -1,0 +1,240 @@
+{
+  "version": "2026.12.16",
+  "date": "2026-12-16 14:48:59",
+  "total_size": 272385,
+  "file_count": 33,
+  "base_url": "https://raw.githubusercontent.com/POC-INDONESIA/fota/main/",
+  "files": [
+    {
+      "path": "/usr/main.py",
+      "size": 2116,
+      "sha256": "0783e418597918797f704c1c0783a634aee3a0481009397e534dcfb740a52f33",
+      "integrity": "sha256-B4PkGFl5GHl/cEwcB4OmNK7joEgQCTl+U03Pt0ClLzM=",
+      "url": "latest/main.py"
+    },
+    {
+      "path": "/usr/pocind/api.mpy",
+      "size": 9991,
+      "sha256": "dbfba79df751c7f018abf0c24420424ad13f56afda5daadd18479ed075c3cba3",
+      "integrity": "sha256-2/unnfdRx/AYq/DCRCBCStE/Vq/aXardGEee0HXDy6M=",
+      "url": "latest/pocind/api.mpy"
+    },
+    {
+      "path": "/usr/pocind/apn.mpy",
+      "size": 1194,
+      "sha256": "0a8a17aae915dc1ac1a604d7b465ba5978a9dc9541dab326c7e2cd32bc27cbd8",
+      "integrity": "sha256-CooXqukV3BrBpgTXtGW6WXip3JVB2rMmx+LNMrwny9g=",
+      "url": "latest/pocind/apn.mpy"
+    },
+    {
+      "path": "/usr/pocind/apn_data.mpy",
+      "size": 7948,
+      "sha256": "dadc31b0baf89ee794096dfc20f97140bdf05ee60bbfbe0fea56863f4db916a7",
+      "integrity": "sha256-2twxsLr4nueUCW38IPlxQL3wXuYLv74P6laGP025Fqc=",
+      "url": "latest/pocind/apn_data.mpy"
+    },
+    {
+      "path": "/usr/pocind/audio_link.mpy",
+      "size": 7841,
+      "sha256": "aac933dad4b538d2e2a2d015c8609fc06afec5c4053b9a17e3090802ba2ce1e2",
+      "integrity": "sha256-qskz2tS1ONLiotAVyGCfwGr+xcQFO5oX4wkIAros4eI=",
+      "url": "latest/pocind/audio_link.mpy"
+    },
+    {
+      "path": "/usr/pocind/authtoken.mpy",
+      "size": 1183,
+      "sha256": "e1e964ff80ecc079e75a5c9513e7d3e8b1b8ccfbeeb02a0adf8221674aa756eb",
+      "integrity": "sha256-4elk/4DswHnnWlyVE+fT6LG4zPvusCoK34IhZ0qnVus=",
+      "url": "latest/pocind/authtoken.mpy"
+    },
+    {
+      "path": "/usr/pocind/channel_screen.mpy",
+      "size": 9861,
+      "sha256": "07736d32abf8a08fa7caa61f174fe8f068dc97d73a2689663ce2a9a5ffaa5f6a",
+      "integrity": "sha256-B3NtMqv4oI+nyqYfF0/o8Gjcl9c6JolmPOKppf+qX2o=",
+      "url": "latest/pocind/channel_screen.mpy"
+    },
+    {
+      "path": "/usr/pocind/config.mpy",
+      "size": 12103,
+      "sha256": "7dd19492bf43269809cb1a6780ca6b3dfc036fe254162e34562dee8705a85490",
+      "integrity": "sha256-fdGUkr9DJpgJyxpngMprPfwDb+JUFi40Vi3uhwWoVJA=",
+      "url": "latest/pocind/config.mpy"
+    },
+    {
+      "path": "/usr/pocind/dev.mpy",
+      "size": 399,
+      "sha256": "db27bef2022f035de42292847bda77f5beb2c22fd980eb4d22481a4ec427e721",
+      "integrity": "sha256-2ye+8gIvA13kIpKEe9p39b6ywi/ZgOtNIkgaTsQn5yE=",
+      "url": "latest/pocind/dev.mpy"
+    },
+    {
+      "path": "/usr/pocind/devcfg.mpy",
+      "size": 2807,
+      "sha256": "4f0215f21e56efaee467a149e8238ade7f4c628666ed3b0e42e14cb679beb588",
+      "integrity": "sha256-TwIV8h5W767kZ6FJ6COK3n9MYoZm7TsOQuFMtnm+tYg=",
+      "url": "latest/pocind/devcfg.mpy"
+    },
+    {
+      "path": "/usr/pocind/devprobe.mpy",
+      "size": 5237,
+      "sha256": "b4faf9bc9b8cca2c66fa147bbe56215a53aaa247532d4700ece9f3c32187ab82",
+      "integrity": "sha256-tPr5vJuMyixm+hR7vlYhWlOqokdTLUcA7OnzwyGHq4I=",
+      "url": "latest/pocind/devprobe.mpy"
+    },
+    {
+      "path": "/usr/pocind/display.mpy",
+      "size": 7647,
+      "sha256": "035237da9d53d7a58b300841c3201c5c1cda3be571954c6ed88d69e10c921865",
+      "integrity": "sha256-A1I32p1T16WLMAhBwyAcXBzaO+VxlUxu2I1p4QySGGU=",
+      "url": "latest/pocind/display.mpy"
+    },
+    {
+      "path": "/usr/pocind/fota_screen.mpy",
+      "size": 2986,
+      "sha256": "105e88cc62b29bc05ef26ab9f40f62b0a19de34146497f1a65c77c4e7740a054",
+      "integrity": "sha256-EF6IzGKym8Be8mq59A9isKGd40FGSX8aZcd8TndAoFQ=",
+      "url": "latest/pocind/fota_screen.mpy"
+    },
+    {
+      "path": "/usr/pocind/keys.mpy",
+      "size": 3717,
+      "sha256": "7e572642b9ad544a175a0cfcee14880f7b9741eab836d3d816e40b0adf53be01",
+      "integrity": "sha256-flcmQrmtVEoXWgz87hSID3uXQeq4NtPYFuQLCt9TvgE=",
+      "url": "latest/pocind/keys.mpy"
+    },
+    {
+      "path": "/usr/pocind/login.mpy",
+      "size": 11666,
+      "sha256": "6faed1d9e1eb0dfaa447eac48f892d6663135fc42bb793c8d1d925a15f28fd36",
+      "integrity": "sha256-b67R2eHrDfqkR+rEj4ktZmMTX8Qrt5PI0dkloV8o/TY=",
+      "url": "latest/pocind/login.mpy"
+    },
+    {
+      "path": "/usr/pocind/login_screen.mpy",
+      "size": 1955,
+      "sha256": "fc3889c41c74b013bc9761f058e788e5223695dfa3af4e4760db2126832087f2",
+      "integrity": "sha256-/DiJxBx0sBO8l2HwWOeI5SI2ld+jr05HYNshJoMgh/I=",
+      "url": "latest/pocind/login_screen.mpy"
+    },
+    {
+      "path": "/usr/pocind/logo.raw",
+      "size": 3744,
+      "sha256": "bac742dffbd1a673ff9631e12ffe8c83440aadca5faef8c6859e475b72776bbb",
+      "integrity": "sha256-usdC3/vRpnP/ljHhL/6Mg0QKrcpfrvjGhZ5HW3J3a7s=",
+      "url": "latest/pocind/logo.raw"
+    },
+    {
+      "path": "/usr/pocind/main.mpy",
+      "size": 20841,
+      "sha256": "6e20cb9f2f55e19804cc55dc87ffddddb376be5f1d82f43c31bd5db4504cd5f0",
+      "integrity": "sha256-biDLny9V4ZgEzFXch//d3bN2vl8dgvQ8Mb1dtFBM1fA=",
+      "url": "latest/pocind/main.mpy"
+    },
+    {
+      "path": "/usr/pocind/mic_link.mpy",
+      "size": 4988,
+      "sha256": "c008ac858cf6b3cb8adf031f27dddbaa7b6e3f3fc62f0167b3d21eac09443185",
+      "integrity": "sha256-wAishYz2s8uK3wMfJ93bqntuPz/GLwFns9IerAlEMYU=",
+      "url": "latest/pocind/mic_link.mpy"
+    },
+    {
+      "path": "/usr/pocind/mqtt.mpy",
+      "size": 5231,
+      "sha256": "cbdd25c1dde7046803a9c2d8722ac47f36c5d05d9f23c35890b532e04b968fab",
+      "integrity": "sha256-y90lwd3nBGgDqcLYcirEfzbF0F2fI8NYkLUy4EuWj6s=",
+      "url": "latest/pocind/mqtt.mpy"
+    },
+    {
+      "path": "/usr/pocind/plmn.mpy",
+      "size": 864,
+      "sha256": "6c7377af10ff604cbaf537eda4494ee226198f7affb35de53e59bdc0a98036a7",
+      "integrity": "sha256-bHN3rxD/YEy69TftpElO4iYZj3r/s13lPlm9wKmANqc=",
+      "url": "latest/pocind/plmn.mpy"
+    },
+    {
+      "path": "/usr/pocind/powerkey.mpy",
+      "size": 5367,
+      "sha256": "5773208d0c82cec18202ad0107c30177a0fdad3f27c56e5a4741d3e42c072ec8",
+      "integrity": "sha256-V3MgjQyCzsGCAq0BB8MBd6D9rT8nxW5aR0HT5CwHLsg=",
+      "url": "latest/pocind/powerkey.mpy"
+    },
+    {
+      "path": "/usr/pocind/ptt_link.mpy",
+      "size": 49855,
+      "sha256": "5196ecf06abcb4c226148fa32a8dacf70f380e8f83663d9f48d74e8f2fc0d129",
+      "integrity": "sha256-UZbs8Gq8tMImFI+jKo2s9w84Do+DZj2fSNdOjy/A0Sk=",
+      "url": "latest/pocind/ptt_link.mpy"
+    },
+    {
+      "path": "/usr/pocind/settings.mpy",
+      "size": 6643,
+      "sha256": "1721f75cd7eaa581223469f5fe69a39503e51a809647e7a64de847ba5bd348a9",
+      "integrity": "sha256-FyH3XNfqpYEiNGn1/mmjlQPlGoCWR+emTehHulvTSKk=",
+      "url": "latest/pocind/settings.mpy"
+    },
+    {
+      "path": "/usr/pocind/sound.mpy",
+      "size": 3589,
+      "sha256": "29c8570dfdd01ae156957ed5afedd6ebeb6c43da15868160031b3e5084503d2b",
+      "integrity": "sha256-KchXDf3QGuFWlX7Vr+3W6+tsQ9oVhoFgAxs+UIRQPSs=",
+      "url": "latest/pocind/sound.mpy"
+    },
+    {
+      "path": "/usr/pocind/splash.mpy",
+      "size": 850,
+      "sha256": "490e6491a672b3dbc5fde7f2cd2926f787992dbff1524c5f4c024d5b4f9d14fb",
+      "integrity": "sha256-SQ5kkaZys9vF/efyzSkm94eZLb/xUkxfTAJNW0+dFPs=",
+      "url": "latest/pocind/splash.mpy"
+    },
+    {
+      "path": "/usr/pocind/splash.raw",
+      "size": 40960,
+      "sha256": "d0843ff08e2129c1fa51bc3ef404e71946c31827090dfe8f024b720e80e86cce",
+      "integrity": "sha256-0IQ/8I4hKcH6Ubw+9ATnGUbDGCcJDf6PAktyDoDobM4=",
+      "url": "latest/pocind/splash.raw"
+    },
+    {
+      "path": "/usr/pocind/standby.mpy",
+      "size": 3495,
+      "sha256": "52622f4093d1e404798d7e6602fbd00c131dbab3d67e7867318ed9fb83bbd52f",
+      "integrity": "sha256-UmIvQJPR5AR5jX5mAvvQDBMdurPWfnhnMY7Z+4O71S8=",
+      "url": "latest/pocind/standby.mpy"
+    },
+    {
+      "path": "/usr/pocind/status.mpy",
+      "size": 7152,
+      "sha256": "cc123ca94eeda0cae76d500242fc88aea03df3946d86da7786bd07c8f74fdf3c",
+      "integrity": "sha256-zBI8qU7toMrnbVACQvyIrqA985Rthtp3hr0HyPdP3zw=",
+      "url": "latest/pocind/status.mpy"
+    },
+    {
+      "path": "/usr/pocind/ui.mpy",
+      "size": 10256,
+      "sha256": "cf5c461df75a311cf53c5b1aa4ccedb669bfcc8b4674456ce487cf23ad6d53a8",
+      "integrity": "sha256-z1xGHfdaMRz1PFsapMzttmm/zItGdEVs5IfPI61tU6g=",
+      "url": "latest/pocind/ui.mpy"
+    },
+    {
+      "path": "/usr/pocind/updater.mpy",
+      "size": 12593,
+      "sha256": "b7c7a20390c43ca265e406ca6052452bb624dcdec881f752f1825ac1ce74b70c",
+      "integrity": "sha256-t8eiA5DEPKJl5AbKYFJFK7Yk3N7IgfdS8YJawc50tww=",
+      "url": "latest/pocind/updater.mpy"
+    },
+    {
+      "path": "/usr/pocind/user_screen.mpy",
+      "size": 2074,
+      "sha256": "c854bebef5be212233c0b891f7e677693ccf76a3c4c724a514602e47de4558f8",
+      "integrity": "sha256-yFS+vvW+ISIzwLiR9+Z3aTzPdqPExySlFGAuR95FWPg=",
+      "url": "latest/pocind/user_screen.mpy"
+    },
+    {
+      "path": "/usr/pocind/ws_client.mpy",
+      "size": 5232,
+      "sha256": "feb57b44bf709913496fef4844f67809e0d67ec82802d7445a7134a6cfbd9550",
+      "integrity": "sha256-/rV7RL9wmRNJb+9IRPZ4CeDWfsgoAtdEWnE0ps+9lVA=",
+      "url": "latest/pocind/ws_client.mpy"
+    }
+  ]
+}

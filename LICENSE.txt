@@ -1,0 +1,68 @@
+END-USER LICENSE AGREEMENT (EULA)
+Copyright (c) 2026 Ibnu Maksum (POCIND). All Rights Reserved.
+
+IMPORTANT – READ CAREFULLY: This End-User License Agreement ("Agreement") is a legal agreement between you (either an individual or a single legal entity, "User") and Ibnu Maksum (POCIND) ("Licensor") for the compiled MicroPython bytecode software (.mpy files) and any associated documentation ("Software"). By installing, copying, flashing, or otherwise using the Software, you agree to be bound by the terms of this Agreement. If you do not agree, do not install or use the Software.
+
+1. GRANT OF LICENSE
+Licensor grants you a revocable, non-exclusive, non-transferable, limited license to use the Software solely in its compiled bytecode form (.mpy) on authorized hardware devices, strictly in accordance with the terms of this Agreement.
+
+2. STRICT RESTRICTIONS
+You shall NOT, and shall not permit any third party to:
+
+No Modification: Modify, adapt, alter, translate, patch, or create derivative works based upon the Software or any part thereof without the prior express written consent of the Licensor.
+
+No Reverse Engineering: Reverse engineer, decompile, disassemble, decode, or otherwise attempt to derive, reconstruct, or discover the original Python source code, algorithms, or underlying structure of the .mpy bytecode—whether manually or through automated tools, decompilers, or Artificial Intelligence (AI) systems.
+
+No Redistribution: Distribute, sublicense, rent, lease, lend, sell, publish, or otherwise transfer the Software (in whole or in part) to any third party.
+
+No Removal of Notices: Remove, obscure, or alter any copyright, trademark, or proprietary notices embedded in or accompanying the Software.
+
+3. INTELLECTUAL PROPERTY RIGHTS
+The Software is licensed, not sold. Licensor retains all right, title, and interest in and to the Software, including all copyrights, trade secrets, and other intellectual property rights worldwide. Any unauthorized modification or reconstruction of the source code constitutes an infringement of Licensor's copyright and a material breach of this Agreement.
+
+4. TERMINATION
+This Agreement is effective until terminated. Your rights under this Agreement will terminate automatically without notice from the Licensor if you fail to comply with any term(s) of this Agreement. Upon termination, you must immediately cease all use of the Software and destroy all copies of the .mpy files in your possession or control.
+
+5. DISCLAIMER OF WARRANTIES
+THE SOFTWARE IS PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+6. LIMITATION OF LIABILITY
+IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING OUT OF OR RELATED TO YOUR USE OF OR INABILITY TO USE THE SOFTWARE.
+
+7. GOVERNING LAW
+This Agreement shall be governed by and construed in accordance with the laws of the Republic of Indonesia, without regard to its conflict of law principles.
+
+
+PERJANJIAN LISENSI PENGGUNA AKHIR (EULA)
+Hak Cipta (c) 2026 Ibnu Maksum (POCIND). Seluruh Hak Cipta Dilindungi Undang-Undang.
+
+PENTING – HARAP BACA DENGAN SEKSAMA: Perjanjian Lisensi Pengguna Akhir ("Perjanjian") ini adalah perjanjian hukum yang mengikat antara Anda (baik individu maupun badan hukum, "Pengguna") dan Ibnu Maksum (POCIND) ("Pemberi Lisensi") terkait perangkat lunak bytecode MicroPython terkompilasi (file .mpy) beserta seluruh dokumentasi terkait ("Perangkat Lunak"). Dengan menginstal, menyalin, mem-flash ke perangkat keras, atau menggunakan Perangkat Lunak ini, Anda setuju untuk terikat oleh syarat dan ketentuan dalam Perjanjian ini. Jika Anda tidak setuju, dilarang menginstal atau menggunakan Perangkat Lunak ini.
+
+1. PEMBERIAN LISENSI
+Pemberi Lisensi memberikan kepada Anda lisensi terbatas, non-eksklusif, tidak dapat dipindahtangankan, dan dapat dicabut sewaktu-waktu untuk menggunakan Perangkat Lunak hanya dalam bentuk bytecode terkompilasi (.mpy) pada perangkat keras yang sah, sesuai dengan ketentuan dalam Perjanjian ini.
+
+2. LARANGAN KERAS (PEMBATASAN)
+Pengguna DILARANG KERAS, dan tidak boleh mengizinkan pihak ketiga mana pun untuk:
+
+Dilarang Mengubah Kode: Mengubah, memodifikasi, mengadaptasi, menerjemahkan, menambal (patch), atau membuat karya turunan berdasarkan Perangkat Lunak atau bagian mana pun darinya tanpa izin tertulis sebelumnya dari Pemberi Lisensi.
+
+Dilarang Melakukan Reverse Engineering: Melakukan rekayasa balik (reverse engineering), dekompilasi (decompile), pembongkaran (disassemble), dekode, atau upaya apa pun untuk mengekstrak, merekonstruksi, atau menemukan kode sumber (source code) Python asli, algoritma, maupun struktur dasar dari bytecode .mpy—baik secara manual maupun menggunakan alat bantu otomatis, decompiler, atau sistem Kecerdasan Buatan (AI).
+
+Dilarang Mendistribusikan Ulang: Mendistribusikan, mensublisensikan, menyewakan, meminjamkan, menjual, mempublikasikan, atau mengalihkan Perangkat Lunak (baik sebagian maupun seluruhnya) kepada pihak lain.
+
+Dilarang Menghapus Pemberitahuan Hak Cipta: Menghapus, mengaburkan, atau mengubah pemberitahuan hak cipta, merek dagang, atau kepemilikan yang tercantum dalam atau menyertai Perangkat Lunak.
+
+3. HAK KEKAYAAN INTELEKTUAL
+Perangkat Lunak ini dilisensikan, bukan dijual. Pemberi Lisensi memegang penuh seluruh hak, kepemilikan, dan kepentingan atas Perangkat Lunak, termasuk seluruh hak cipta, rahasia dagang, dan hak kekayaan intelektual lainnya. Setiap modifikasi atau rekonstruksi kode sumber tanpa izin merupakan pelanggaran hak cipta (Undang-Undang Hak Cipta) dan pelanggaran berat terhadap Perjanjian ini.
+
+4. PENGAKHIRAN LISENSI
+Perjanjian ini berlaku hingga diakhiri. Hak Anda berdasarkan Perjanjian ini akan berakhir secara otomatis tanpa pemberitahuan dari Pemberi Lisensi apabila Anda gagal mematuhi ketentuan apa pun dalam Perjanjian ini. Setelah pengakhiran, Anda wajib segera menghentikan seluruh penggunaan Perangkat Lunak dan memusnahkan seluruh salinan file .mpy yang berada dalam penguasaan atau kendali Anda.
+
+5. PENAFIAN JAMINAN
+PERANGKAT LUNAK INI DISEDIAKAN "SEBAGAIMANA ADANYA" (AS IS), TANPA JAMINAN DALAM BENTUK APA PUN, BAIK TERSURAT MAUPUN TERSIRAT, TERMASUK NAMUN TIDAK TERBATAS PADA JAMINAN KELAYAKAN JUAL, KESESUAIAN UNTUK TUJUAN TERTENTU, DAN NON-PELANGGARAN.
+
+6. PEMBATASAN TANGGUNG JAWAB
+DALAM KEADAAN APA PUN, PEMBERI LISENSI TIDAK BERTANGGUNG JAWAB ATAS KERUGIAN TIDAK LANGSUNG, INSIDENTAL, KHUSUS, KONSEKUENSIAL, ATAU HUKUMAN YANG TIMBUL DARI ATAU TERKAIT DENGAN PENGGUNAAN ATAU KETIDAKMAMPUAN MENGGUNAKAN PERANGKAT LUNAK INI.
+
+7. HUKUM YANG BERLAKU
+Perjanjian ini diatur oleh dan ditafsirkan sesuai dengan hukum Republik Indonesia.
