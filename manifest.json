@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.16",
-  "date": "2026-12-16 14:48:59",
-  "total_size": 272385,
+  "version": "2026.12.17",
+  "date": "2026-12-17 17:23:54",
+  "total_size": 272366,
   "file_count": 33,
-  "base_url": "https://raw.githubusercontent.com/POC-INDONESIA/fota/main/",
+  "base_url": "http://global.pocindonesia.web.id/fota/",
   "files": [
     {
       "path": "/usr/main.py",
@@ -57,8 +57,8 @@
     {
       "path": "/usr/pocind/config.mpy",
       "size": 12103,
-      "sha256": "7dd19492bf43269809cb1a6780ca6b3dfc036fe254162e34562dee8705a85490",
-      "integrity": "sha256-fdGUkr9DJpgJyxpngMprPfwDb+JUFi40Vi3uhwWoVJA=",
+      "sha256": "ae39ad3887f10e1d9ce9140a55afe574071553fcd546ace87e74f93cc60d4539",
+      "integrity": "sha256-rjmtOIfxDh2c6RQKVa/ldAcVU/zVRqzofnT5PMYNRTk=",
       "url": "latest/pocind/config.mpy"
     },
     {
@@ -217,9 +217,9 @@
     },
     {
       "path": "/usr/pocind/updater.mpy",
-      "size": 12593,
-      "sha256": "b7c7a20390c43ca265e406ca6052452bb624dcdec881f752f1825ac1ce74b70c",
-      "integrity": "sha256-t8eiA5DEPKJl5AbKYFJFK7Yk3N7IgfdS8YJawc50tww=",
+      "size": 12574,
+      "sha256": "abe3378480f138b2befcc0c2e53010c08673d83fef23a6943b22aff0d910bcb0",
+      "integrity": "sha256-q+M3hIDxOLK+/MDC5TAQwIZz2D/vI6aUOyKv8NkQvLA=",
       "url": "latest/pocind/updater.mpy"
     },
     {
