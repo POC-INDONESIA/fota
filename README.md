@@ -27,4 +27,4 @@ bagian merah tidak wajib, tidak wajib open port, yang penting port port muncul
 ### Unduh [Firmware](https://github.com/POC-INDONESIA/fota/releases/tag/2026.11.8)
 
 - [SMP G2](https://github.com/POC-INDONESIA/fota/releases/download/2026.11.8/QPY_OCPU_V0003_EC600M_CNLE_FW_app.bin)
-- [OSAKA C2026](https://github.com/POC-INDONESIA/fota/releases/download/2026.11.8/QPY_OCPU_V0003_EC600N_CNLC_FW_app.bin)
+- [OSAKA C2026](https://github.com/POC-INDONESIA/fota/releases/download/2026.11.8/QPY_OCPU_V0007_EC600N_CNLC_FW_app.bin)

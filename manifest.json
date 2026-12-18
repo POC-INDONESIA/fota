@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.17",
-  "date": "2026-12-17 17:23:54",
-  "total_size": 272366,
+  "version": "2026.12.18",
+  "date": "2026-12-18 14:15:33",
+  "total_size": 273105,
   "file_count": 33,
   "base_url": "http://global.pocindonesia.web.id/fota/",
   "files": [
@@ -57,8 +57,8 @@
     {
       "path": "/usr/pocind/config.mpy",
       "size": 12103,
-      "sha256": "ae39ad3887f10e1d9ce9140a55afe574071553fcd546ace87e74f93cc60d4539",
-      "integrity": "sha256-rjmtOIfxDh2c6RQKVa/ldAcVU/zVRqzofnT5PMYNRTk=",
+      "sha256": "f0284473d172f4e526859a352f2974d7dc40bf0e0948ea5ecff330f716136550",
+      "integrity": "sha256-8ChEc9Fy9OUmhZo1Lyl019xAvw4JSOpez/Mw9xYTZVA=",
       "url": "latest/pocind/config.mpy"
     },
     {
@@ -105,9 +105,9 @@
     },
     {
       "path": "/usr/pocind/login.mpy",
-      "size": 11666,
-      "sha256": "6faed1d9e1eb0dfaa447eac48f892d6663135fc42bb793c8d1d925a15f28fd36",
-      "integrity": "sha256-b67R2eHrDfqkR+rEj4ktZmMTX8Qrt5PI0dkloV8o/TY=",
+      "size": 12405,
+      "sha256": "410f6569762085f171d8a8da0ac56a5746921d24c50e9d172e48b062d41afca8",
+      "integrity": "sha256-QQ9laXYghfFx2KjaCsVqV0aSHSTFDp0XLkiwYtQa/Kg=",
       "url": "latest/pocind/login.mpy"
     },
     {
