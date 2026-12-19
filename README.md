@@ -10,6 +10,21 @@ saat ini baru mendukung 2 HT
 |-------|-----|
 | [![OSAKA C2026](img/osakaC2026.jpg)](https://s.shopee.co.id/8poA2SquUX) | [![SMP G2](img/SMPG2.jpg)](https://s.shopee.co.id/60TyffiKD4) |
 
+## Petunjuk penggunaan
+
+Tombol berfungsi berbeda pada halaman Utama
+
+- Tombol atas untuk melihat daftar user yang online
+- Tombol Bawah untuk membuka Settings
+- Tombol Menu untuk pilih channel
+
+Tombol Power
+- klik 1 kali untuk kembali
+- klik 2 kali untuk refresh koneksi
+- klik tahan untuk mematikan perangkat
+
+pada halaman lain Tombol Atas Bawah sesuai dengan fungsinya, dan tombol menu sebagai OK.
+
 ## Instalasi
 
 ### Windows
