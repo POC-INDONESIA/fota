@@ -1,6 +1,6 @@
 {
   "version": "2026.12.20",
-  "date": "2026-12-20 19:45:50",
+  "date": "2026-12-20 19:49:20",
   "total_size": 277460,
   "file_count": 33,
   "base_url": "http://global.pocindonesia.web.id/fota/",
@@ -57,8 +57,8 @@
     {
       "path": "/usr/pocind/config.mpy",
       "size": 12301,
-      "sha256": "88e8f33ea8f2ff6a642745fce7b14f1e6fabf0a6c261b87db6cd2c5e2096092e",
-      "integrity": "sha256-iOjzPqjy/2pkJ0X857FPHm+r8KbCYbh9ts0sXiCWCS4=",
+      "sha256": "a65886ca679e9aac4e9e55626ac53e7d936b706e55e64d24492231e738e3ee33",
+      "integrity": "sha256-pliGymeemqxOnlViasU+fZNrcG5V5k0kSSIx5zjj7jM=",
       "url": "latest/pocind/config.mpy"
     },
     {
